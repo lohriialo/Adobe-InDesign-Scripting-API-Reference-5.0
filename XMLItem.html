@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="copyright" content="(C) Copyright 2025" />
+<meta name="DC.rights.owner" content="(C) Copyright 2025" />
+<meta name="generator" content="DITA-OT" /><meta name="DC.type" content="topic" />
+<meta name="DC.title" content="XMLItem" />
+<meta name="DC.format" content="XHTML" />
+<meta name="DC.identifier" content="d1e255019" />
+<link rel="stylesheet" type="text/css" href="commonltr.css" />
+<title>XMLItem</title>
+<link rel="stylesheet" type="text/css" href="styles/main.css" />
+<script type="text/javascript" src="scripts/main.js"></script>
+</head>
+<body id="d1e255019">
+
+   <h1 class="title topictitle1" id="ariaid-title1">
+      <span class="keyword">XMLItem</span>
+   </h1>
+
+   <div class="body">
+      <p class="p description">An XML item.</p>
+
+      <p class="p quicklinks">
+         Go to <strong class="ph b">
+            <a class="xref" href="#d1e255019__iProps">Property Listing</a>
+         </strong> | <strong class="ph b">
+            <a class="xref" href="#d1e255019__iMethods">Method Listing</a>
+         </strong>
+      </p>
+
+      <div class="section"><h2 class="title sectiontitle">Methods:</h2>
+         
+         <p class="p">
+            <a class="xref" href="#d1e255019__d1e255119">duplicate</a>,  <a class="xref" href="#d1e255019__d1e255129">getElements</a>,  <a class="xref" href="#d1e255019__d1e255141">remove</a>,  <a class="xref" href="#d1e255019__d1e255146">select</a>,  <a class="xref" href="#d1e255019__d1e255166">toSource</a>,  <a class="xref" href="#d1e255019__d1e255177">toSpecifier</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Objects:</h2>
+         
+         <p class="p">
+            <a class="xref" href="Number.html#d1e4548">Number</a>, <a class="xref" href="Object.html#d1e538">Object</a>, <a class="xref" href="XMLComments.html#d1e254123">XMLComments</a>, <a class="xref" href="XMLElements.html#d1e251199">XMLElements</a>, <a class="xref" href="XMLInstructions.html#d1e254669">XMLInstructions</a>, <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Hierarchy:</h2>
+         
+         <p class="p">Class: XMLItem</p>
+
+         <p class="p">Subclasses:
+								<a class="xref" href="XMLElement.html#d1e249778">XMLElement</a> | <a class="xref" href="XMLComment.html#d1e253927">XMLComment</a> | <a class="xref" href="XMLInstruction.html#d1e254463">XMLInstruction</a> | <a class="xref" href="DTD.html#d1e255475">DTD</a>
+         </p>
+
+      </div>
+
+      <div class="section" id="d1e255019__iProps"><h2 class="title sectiontitle">Property Listing</h2>
+         
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all"><colgroup><col style="width:20%" /><col style="width:10%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e159">
+                        <p class="p">Property</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e165">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e171">
+                        <p class="p">Access</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e177">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">id</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">The unique ID of the XMLItem.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">index</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">The index of the XMLItem within its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">parent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="XMLElement.html#d1e249778">XMLElement</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Document.html#d1e29046">Document</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">The parent of the XMLItem (a Document, XMLElement or XMLItem).</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">properties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">A property that allows setting of several properties at the same time.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">xmlComments</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="XMLComments.html#d1e254123">XMLComments</a>
+                           <em class="ph i">
+                              <a class="xref" href="XMLComment.html#d1e253927">XMLComment</a>
+                           </em>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">A collection of XML comments.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">xmlElements</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="XMLElements.html#d1e251199">XMLElements</a>
+                           <em class="ph i">
+                              <a class="xref" href="XMLElement.html#d1e249778">XMLElement</a>
+                           </em>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">A collection of XML elements.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">xmlInstructions</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="XMLInstructions.html#d1e254669">XMLInstructions</a>
+                           <em class="ph i">
+                              <a class="xref" href="XMLInstruction.html#d1e254463">XMLInstruction</a>
+                           </em>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">A collection of XML instructions.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e159 ">
+                        <p class="p clip_button">xmlItems</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e165 ">
+                        <p class="p">
+                           <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>
+                           <em class="ph i">
+                              <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>
+                           </em>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e171 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e177 ">
+                        <p class="p description">A collection of XML items.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section" id="d1e255019__iMethods"><h2 class="title sectiontitle">Method Listing</h2>
+         
+         <p class="p methodName" id="d1e255019__d1e255119">
+            <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>
+            <strong class="ph b clip_button">duplicate</strong> ()</p>
+
+         <p class="p description">Duplicates the XMLItem.</p>
+
+         <p class="p methodName" id="d1e255019__d1e255129">
+            <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>
+            <strong class="ph b clip_button">getElements</strong> ()</p>
+
+         <p class="p description">Resolves the object specifier, creating an array of object references.</p>
+
+         <p class="p methodName" id="d1e255019__d1e255141">undefined <strong class="ph b clip_button">remove</strong> ()</p>
+
+         <p class="p description">Deletes the XMLItem.</p>
+
+         <p class="p methodName" id="d1e255019__d1e255146">undefined <strong class="ph b clip_button">select</strong> ([existingSelection:<em class="ph i">SelectionOptions</em>=SelectionOptions])</p>
+
+         <p class="p description">Selects the object.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e550">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e556">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d190565e562">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e550 ">
+                        <p class="p">existingSelection</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e556 ">
+                        <p class="p">
+                           <a class="xref" href="SelectionOptions.html#d1e58857">SelectionOptions</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">SelectionOptions.ADD_TO</p>
+
+                        <p class="p enumInPTable clip_button">SelectionOptions.REMOVE_FROM</p>
+
+                        <p class="p enumInPTable clip_button">SelectionOptions.REPLACE_WITH</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d190565e562 ">
+                        <p class="p description">The selection status of the XMLItem in relation to previously selected objects. (Optional)</p>
+
+                        <p class="p"> (default: SelectionOptions.REPLACE_WITH)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e255019__d1e255166">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSource</strong> ()</p>
+
+         <p class="p description">Generates a string which, if executed, will return the XMLItem.</p>
+
+         <p class="p methodName" id="d1e255019__d1e255177">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSpecifier</strong> ()</p>
+
+         <p class="p description">Retrieves the object specifier.</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Object of</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="XMLRuleMatchData.html#d1e259688">XMLRuleMatchData</a>.element</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Button.html#d1e71780">Button</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Cell.html#d1e168386">Cell</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Document.html#d1e29046">Document</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPS.html#d1e108311">EPS</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FormField.html#d1e69124">FormField</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Graphic.html#d1e115096">Graphic</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLine.html#d1e98219">GraphicLine</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Group.html#d1e103791">Group</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Image.html#d1e106494">Image</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImportedPage.html#d1e120130">ImportedPage</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Movie.html#d1e75251">Movie</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Oval.html#d1e92632">Oval</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDF.html#d1e110043">PDF</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PICT.html#d1e113429">PICT</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageItem.html#d1e89949">PageItem</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Polygon.html#d1e100971">Polygon</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Rectangle.html#d1e95425">Rectangle</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Sound.html#d1e76560">Sound</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Story.html#d1e215145">Story</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Table.html#d1e170651">Table</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextFrame.html#d1e211981">TextFrame</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="WMF.html#d1e111762">WMF</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XmlStory.html#d1e255922">XmlStory</a>.associatedXMLElement</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Character.html#d1e186073">Character</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InsertionPoint.html#d1e208283">InsertionPoint</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Line.html#d1e193470">Line</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Paragraph.html#d1e200866">Paragraph</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Text.html#d1e182378">Text</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextColumn.html#d1e197168">TextColumn</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextStyleRange.html#d1e204585">TextStyleRange</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Word.html#d1e189771">Word</a>.associatedXMLElements</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLComment.html#d1e253927">XMLComment</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLElement.html#d1e249778">XMLElement</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLInstruction.html#d1e254463">XMLInstruction</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>.parent</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Return</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>.<a class="xref" href="XMLItem.html#d1e255019__d1e255119">duplicate</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItem.html#d1e255019">XMLItem</a>.<a class="xref" href="XMLItem.html#d1e255019__d1e255129">getElements</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255209">anyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255229">everyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255416">nextItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255440">previousItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255285">itemByID</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255251">item</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255308">itemByName</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255331">itemByRange</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255241">firstItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255396">lastItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItems.html#d1e255190">XMLItems</a>.<a class="xref" href="XMLItems.html#d1e255190__d1e255406">middleItem</a>()</p>
+
+      </div>
+
+   </div>
+
+</body>
+</html>

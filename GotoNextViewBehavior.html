@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="copyright" content="(C) Copyright 2025" />
+<meta name="DC.rights.owner" content="(C) Copyright 2025" />
+<meta name="generator" content="DITA-OT" /><meta name="DC.type" content="topic" />
+<meta name="DC.title" content="GotoNextViewBehavior" />
+<meta name="DC.format" content="XHTML" />
+<meta name="DC.identifier" content="d1e80309" />
+<link rel="stylesheet" type="text/css" href="commonltr.css" />
+<title>GotoNextViewBehavior</title>
+<link rel="stylesheet" type="text/css" href="styles/main.css" />
+<script type="text/javascript" src="scripts/main.js"></script>
+</head>
+<body id="d1e80309">
+
+   <h1 class="title topictitle1" id="ariaid-title1">
+      <span class="keyword">GotoNextViewBehavior</span>
+   </h1>
+
+   <div class="body">
+      <p class="p description">A behavior object that jumps to the next view.</p>
+
+      <p class="p quicklinks">
+         Go to <strong class="ph b">
+            <a class="xref" href="#d1e80309__iProps">Property Listing</a>
+         </strong> | <strong class="ph b">
+            <a class="xref" href="#d1e80309__iMethods">Method Listing</a>
+         </strong>
+      </p>
+
+      <div class="section"><h2 class="title sectiontitle">Methods:</h2>
+         
+         <p class="p">
+            <a class="xref" href="#d1e80309__d1e80417">extractLabel</a>,  <a class="xref" href="#d1e80309__d1e80440">getElements</a>,  <a class="xref" href="#d1e80309__d1e80452">insertLabel</a>,  <a class="xref" href="#d1e80309__d1e80480">remove</a>,  <a class="xref" href="#d1e80309__d1e80485">toSource</a>,  <a class="xref" href="#d1e80309__d1e80496">toSpecifier</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Objects:</h2>
+         
+         <p class="p">
+            <a class="xref" href="BehaviorEvents.html#d1e57220">BehaviorEvents</a>, <a class="xref" href="Boolean.html#d1e4783">Boolean</a>, <a class="xref" href="GoToZoomOptions.html#d1e57303">GoToZoomOptions</a>, <a class="xref" href="Number.html#d1e4548">Number</a>, <a class="xref" href="Object.html#d1e538">Object</a>, <a class="xref" href="String.html#d1e3790">String</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Hierarchy:</h2>
+         
+         <p class="p">Superclass: 
+									<a class="xref" href="Behavior.html#d1e77808">Behavior</a>
+         </p>
+
+         <p class="p">Class: GotoNextViewBehavior</p>
+
+      </div>
+
+      <div class="section" id="d1e80309__iProps"><h2 class="title sectiontitle">Property Listing</h2>
+         
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all"><colgroup><col style="width:20%" /><col style="width:10%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e147">
+                        <p class="p">Property</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e153">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e159">
+                        <p class="p">Access</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e165">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">behaviorEvent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="BehaviorEvents.html#d1e57220">BehaviorEvents</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.MOUSE_DOWN</p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.MOUSE_ENTER</p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.MOUSE_EXIT</p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.MOUSE_UP</p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.ON_BLUR</p>
+
+                        <p class="p enumInPTable clip_button">BehaviorEvents.ON_FOCUS</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The event which triggers the behavior.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">enableBehavior</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">If true, the behavior is enabled.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">id</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The unique ID of the GotoNextViewBehavior.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">index</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The index of the GotoNextViewBehavior within its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">label</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">A property that can be set to any string.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">name</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The name of the GotoNextViewBehavior.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">parent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="Button.html#d1e71780">Button</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FormField.html#d1e69124">FormField</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The parent of the GotoNextViewBehavior (a Button or FormField).</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">properties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">A property that allows setting of several properties at the same time.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e147 ">
+                        <p class="p clip_button">zoomSetting</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e153 ">
+                        <p class="p">
+                           <a class="xref" href="GoToZoomOptions.html#d1e57303">GoToZoomOptions</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">GoToZoomOptions.ACTUAL_SIZE</p>
+
+                        <p class="p enumInPTable clip_button">GoToZoomOptions.FIT_VISIBLE</p>
+
+                        <p class="p enumInPTable clip_button">GoToZoomOptions.FIT_WIDTH</p>
+
+                        <p class="p enumInPTable clip_button">GoToZoomOptions.FIT_WINDOW</p>
+
+                        <p class="p enumInPTable clip_button">GoToZoomOptions.INHERIT_ZOOM</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e159 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e165 ">
+                        <p class="p description">The zoom setting.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section" id="d1e80309__iMethods"><h2 class="title sectiontitle">Method Listing</h2>
+         
+         <p class="p methodName" id="d1e80309__d1e80417">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">extractLabel</strong> (key:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Gets the label value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e537">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e543">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e549">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e537 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e543 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e549 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e80309__d1e80440">
+            <a class="xref" href="GotoNextViewBehavior.html#d1e80309">GotoNextViewBehavior</a>
+            <strong class="ph b clip_button">getElements</strong> ()</p>
+
+         <p class="p description">Resolves the object specifier, creating an array of object references.</p>
+
+         <p class="p methodName" id="d1e80309__d1e80452">undefined <strong class="ph b clip_button">insertLabel</strong> (key:<em class="ph i">String</em>, value:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Sets the label to the value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e630">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e636">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d399465e642">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e630 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e636 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e642 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e630 ">
+                        <p class="p">value</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e636 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d399465e642 ">
+                        <p class="p description">The value.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e80309__d1e80480">undefined <strong class="ph b clip_button">remove</strong> ()</p>
+
+         <p class="p description">Deletes the GotoNextViewBehavior.</p>
+
+         <p class="p methodName" id="d1e80309__d1e80485">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSource</strong> ()</p>
+
+         <p class="p description">Generates a string which, if executed, will return the GotoNextViewBehavior.</p>
+
+         <p class="p methodName" id="d1e80309__d1e80496">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSpecifier</strong> ()</p>
+
+         <p class="p description">Retrieves the object specifier.</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Return</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80527">add</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehavior.html#d1e80309">GotoNextViewBehavior</a>.<a class="xref" href="GotoNextViewBehavior.html#d1e80309__d1e80440">getElements</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80550">anyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80570">everyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80758">nextItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80781">previousItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80626">itemByID</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80593">item</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80649">itemByName</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80672">itemByRange</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80582">firstItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80737">lastItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehaviors.html#d1e80508">GotoNextViewBehaviors</a>.<a class="xref" href="GotoNextViewBehaviors.html#d1e80508__d1e80747">middleItem</a>()</p>
+
+      </div>
+
+   </div>
+
+</body>
+</html>
